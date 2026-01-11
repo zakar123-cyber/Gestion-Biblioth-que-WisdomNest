@@ -1,0 +1,96 @@
+﻿using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.Data.SqlClient;
+using System;
+using System.Collections.Generic;
+
+namespace GestionStock.Pages
+{
+    public class ClientsModel : PageModel
+    {
+        public List<ClientInfo> listClients { get; set; } = new List<ClientInfo>();
+        public string SearchTerm { get; set; } = "";
+
+        // Bind search from query string (e.g. ?search=foo)
+        public void OnGet(string search)
+        {
+            SearchTerm = search ?? string.Empty;
+
+            string connectionString =
+                "Data Source=LAPTOP-IQBSUGIJ\\SQLEXPRESS;" +
+                "Initial Catalog=GestionStockDB;" +
+                "Integrated Security=True;" +
+                "TrustServerCertificate=True;";
+
+            try
+            {
+                using (SqlConnection con = new SqlConnection(connectionString))
+                {
+                    con.Open();
+
+                    string sql;
+                    if (string.IsNullOrWhiteSpace(SearchTerm))
+                    {
+                        sql = "SELECT * FROM Client ORDER BY Id";
+                        using (SqlCommand cmd = new SqlCommand(sql, con))
+                        using (SqlDataReader rd = cmd.ExecuteReader())
+                        {
+                            while (rd.Read())
+                            {
+                                listClients.Add(new ClientInfo
+                                {
+                                    id = rd.GetInt32(0),
+                                    nom = rd.GetString(1),
+                                    email = rd.GetString(2),
+                                    telephone = rd.GetString(3),
+                                    adresse = rd.GetString(4)
+                                });
+                            }
+                        }
+                    }
+                    else
+                    {
+                        sql = "SELECT * FROM Client WHERE nom LIKE @q OR email LIKE @q OR telephone LIKE @q OR adresse LIKE @q ORDER BY Id";
+                        using (SqlCommand cmd = new SqlCommand(sql, con))
+                        {
+                            cmd.Parameters.AddWithValue("@q", "%" + SearchTerm + "%");
+                            using (SqlDataReader rd = cmd.ExecuteReader())
+                            {
+                                while (rd.Read())
+                                {
+                                    listClients.Add(new ClientInfo
+                                    {
+                                        id = rd.GetInt32(0),
+                                        nom = rd.GetString(1),
+                                        email = rd.GetString(2),
+                                        telephone = rd.GetString(3),
+                                        adresse = rd.GetString(4)
+                                    });
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                listClients.Add(new ClientInfo
+                {
+                    id = -1,
+                    nom = "ERROR: " + ex.Message,
+                    email = "",
+                    telephone = "",
+                    adresse = ""
+                });
+            }
+        }
+    }
+
+    public class ClientInfo
+    {
+        public int id;
+        public string nom;
+        public string email;
+        public string telephone;
+        public string adresse;
+    }
+}

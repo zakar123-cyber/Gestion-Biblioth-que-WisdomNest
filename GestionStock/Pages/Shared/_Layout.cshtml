@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - WisdomNest</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <style>
+        /* GLOBAL LAYOUT FIXES */
+        :root {
+            --bg-deep: #080a0c;
+            --bg-sidebar: #0f1216;
+            --neon-green: #29cf42;
+            --border-subtle: #21262d;
+        }
+
+        body {
+            background-color: var(--bg-deep) !important;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Navbar - Fixed to match WisdomNest theme */
+        header nav.navbar {
+            background-color: var(--bg-sidebar) !important;
+            border-bottom: 1px solid var(--border-subtle) !important;
+            padding-left: 240px; /* Shifts the nav content to account for sidebar */
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+            .nav-link:hover {
+                color: var(--neon-green) !important;
+            }
+
+        /* Main Content Container - Removing default Bootstrap constraints */
+        .container.main-wrapper {
+            max-width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        /* THE FOOTER FIX */
+        footer.footer {
+            background-color: transparent !important;
+            border-top: 1px solid var(--border-subtle) !important;
+            color: white !important;
+            position: relative;
+            padding: 20px 0;
+            width: 100%;
+            /* This ensures the footer text centers in the space LEFT of the sidebar */
+            padding-left: 240px;
+            text-align: center;
+        }
+
+            footer.footer a {
+                color: var(--neon-green) !important;
+                text-decoration: none;
+            }
+
+                footer.footer a:hover {
+                    text-decoration: underline;
+                }
+
+        /* If no sidebar is present (like on Login), remove the offset */
+        body.no-sidebar header nav.navbar,
+        body.no-sidebar footer.footer {
+            padding-left: 0 !important;
+        }
+    </style>
+</head>
+<body class="@(ViewData["NoSidebar"] != null ? "no-sidebar" : "")">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm box-shadow mb-3">
+            <div class="container-fluid px-4">
+                <a class="navbar-brand" asp-area="" asp-page="/Index" style="font-weight:800; color: var(--neon-green) !important;">WisdomNest</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/Privacy">Privacy</a>
+
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/pages_principal/admin">Admin</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container main-wrapper">
+        <main role="main">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container-fluid">
+            &copy; 2025 - WisdomNest - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

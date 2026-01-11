@@ -1,0 +1,84 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.Data.SqlClient;
+using System;
+using static GestionStock.Pages.ClientsModel;
+
+namespace GestionStock.Pages
+{
+    public class createModel : PageModel
+    {
+        public ClientInfo clientInfo = new ClientInfo();
+        public string errorMessage = "";
+        public string SuccessMessage = "";
+
+        public void OnGet()
+        {
+            // nothing for GET
+        }
+
+        public IActionResult OnPost()
+        {
+            // Get values from form
+            clientInfo.nom = Request.Form["nom"];
+            clientInfo.email = Request.Form["email"];
+            clientInfo.telephone = Request.Form["telephone"];
+            clientInfo.adresse = Request.Form["adresse"];
+
+            // Validate
+            if (string.IsNullOrWhiteSpace(clientInfo.nom) ||
+                string.IsNullOrWhiteSpace(clientInfo.email) ||
+                string.IsNullOrWhiteSpace(clientInfo.telephone) ||
+                string.IsNullOrWhiteSpace(clientInfo.adresse))
+            {
+                errorMessage = "Tous les champs sont obligatoires";
+                return Page();
+            }
+
+            // Save to database with manual auto-increment Id
+            try
+            {
+                string connectionString =
+                    "Data Source=LAPTOP-IQBSUGIJ\\SQLEXPRESS;" +
+                    "Initial Catalog=GestionStockDB;" +
+                    "Integrated Security=True;" +
+                    "TrustServerCertificate=True;";
+
+                using (SqlConnection con = new SqlConnection(connectionString))
+                {
+                    con.Open();
+
+                    // Compute next Id
+                    int nextId = 1;
+                    using (SqlCommand cmdMax = new SqlCommand("SELECT ISNULL(MAX(Id),0) FROM Client", con))
+                    {
+                        nextId = (int)cmdMax.ExecuteScalar() + 1;
+                    }
+
+                    // Insert new client
+                    string sql = "INSERT INTO Client (Id, nom, email, telephone, adresse) " +
+                                 "VALUES (@id, @nom, @email, @telephone, @adresse)";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
+                    {
+                        cmd.Parameters.AddWithValue("@id", nextId);
+                        cmd.Parameters.AddWithValue("@nom", clientInfo.nom);
+                        cmd.Parameters.AddWithValue("@email", clientInfo.email);
+                        cmd.Parameters.AddWithValue("@telephone", clientInfo.telephone);
+                        cmd.Parameters.AddWithValue("@adresse", clientInfo.adresse);
+
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+
+                // Redirect to clients list after successful insert
+                return RedirectToPage("/Clients");
+            }
+            catch (Exception ex)
+            {
+                errorMessage = "Erreur lors de l'ajout du client: " + ex.Message;
+                return Page();
+            }
+        }
+    }
+}

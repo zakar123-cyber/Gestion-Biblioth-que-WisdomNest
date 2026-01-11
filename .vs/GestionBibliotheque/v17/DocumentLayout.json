@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\commandes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\commandes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\admin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\admin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\crud_pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\crud_pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\commandes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\commandes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\livres.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\livres.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\livres.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\livres.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\crud_pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\crud_pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\pages_principal\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\pages_principal\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\crud_pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\crud_pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\crud_pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\crud_pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\crud_pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\crud_pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|c:\\users\\lenovo\\desktop\\programmer\\4iir\\poo (.net)\\gestionbiblioth\u00E9que\\gestionbiblioth\u00E9que\\gestionstock\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445412D6-FDB9-4A97-8105-FEDA5DC83932}|GestionStock\\GestionBibliotheque.csproj|solutionrelative:gestionstock\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/localhost_SQLEXPRESS01/GestBibliotheque/True/SqlTable/dbo.Livres.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Commandes.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Commandes.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Commandes.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Commandes.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Commandes.cshtml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:40:36.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\crud_pages\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Delete.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\crud_pages\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T22:25:07.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Admin.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Admin.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Admin.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Admin.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:24:13.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "livres.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\livres.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\livres.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\livres.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\livres.cshtml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:59:46.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Users.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Users.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Users.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Users.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wEsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:38:32.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "livres.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\livres.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\livres.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\livres.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\livres.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAAAOsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T20:14:49.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Commandes.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Commandes.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Commandes.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Commandes.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Commandes.cshtml",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAAAAYBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T10:08:59.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\create.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\crud_pages\\create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\create.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\crud_pages\\create.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwOEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:27:55.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Users.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Users.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Users.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Users.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAEkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T14:38:16.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Profile.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Profile.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Profile.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Profile.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Profile.cshtml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswEYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T13:10:03.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Profile.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\pages_principal\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\pages_principal\\Profile.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\pages_principal\\Profile.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T13:13:06.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:10:16.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\crud_pages\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Edit.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\crud_pages\\Edit.cshtml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:27:36.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\crud_pages\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Delete.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\crud_pages\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T13:48:21.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Privacy.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:28:37.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAmwHgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T19:44:01.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAGcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T00:33:32.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\crud_pages\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\crud_pages\\Edit.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\crud_pages\\Edit.cshtml",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAmwPYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T23:17:55.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Index.cshtml",
+              "RelativeToolTip": "GestionStock\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAQwOwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:22:42.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Program.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Program.cs",
+              "RelativeToolTip": "GestionStock\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:28:41.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionStock\\Pages\\Error.cshtml.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\programmer\\4IIR\\poo (.net)\\GestionBiblioth\u00E9que\\GestionBiblioth\u00E9que\\GestionStock\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "GestionStock\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:22:41.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dbo.Livres.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/localhost_SQLEXPRESS01/GestBibliotheque/True/SqlTable/dbo.Livres.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/localhost_SQLEXPRESS01/GestBibliotheque/True/SqlTable/dbo.Livres.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-02T13:43:02.824Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

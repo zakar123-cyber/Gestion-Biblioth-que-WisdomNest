@@ -1,0 +1,112 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.Data.SqlClient;
+using System;
+using static GestionStock.Pages.ClientsModel;
+
+namespace GestionStock.Pages
+{
+    public class EditModel : PageModel
+    {
+        public ClientInfo ClientInfo = new ClientInfo();
+        public string errorMessage = "";
+
+        public void OnGet()
+        {
+            string id = Request.Query["id"];
+            if (string.IsNullOrEmpty(id))
+            {
+                errorMessage = "Id client manquant";
+                return;
+            }
+
+            try
+            {
+                string connectionString =
+                    "Data Source=LAPTOP-6S34EJMP\\SQLEXPRESS;" +
+                    "Initial Catalog=GestionStockDB;" +
+                    "Integrated Security=True;" +
+                    "TrustServerCertificate=True;";
+
+                using (SqlConnection con = new SqlConnection(connectionString))
+                {
+                    con.Open();
+                    string sql = "SELECT * FROM Client WHERE Id=@id";
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
+                    {
+                        cmd.Parameters.AddWithValue("@id", id);
+                        using (SqlDataReader rd = cmd.ExecuteReader())
+                        {
+                            if (rd.Read())
+                            {
+                                ClientInfo.id = rd.GetInt32(0);
+                                ClientInfo.nom = rd.GetString(1);
+                                ClientInfo.email = rd.GetString(2);
+                                ClientInfo.telephone = rd.GetString(3);
+                                ClientInfo.adresse = rd.GetString(4);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                errorMessage = "Erreur lors de la r�cup�ration du client: " + ex.Message;
+            }
+        }
+
+        public IActionResult OnPost()
+        {
+            // Get form values
+            ClientInfo.id = int.Parse(Request.Form["id"]);
+            ClientInfo.nom = Request.Form["nom"];
+            ClientInfo.email = Request.Form["email"];
+            ClientInfo.telephone = Request.Form["telephone"];
+            ClientInfo.adresse = Request.Form["adresse"];
+
+            if (string.IsNullOrWhiteSpace(ClientInfo.nom) ||
+                string.IsNullOrWhiteSpace(ClientInfo.email) ||
+                string.IsNullOrWhiteSpace(ClientInfo.telephone) ||
+                string.IsNullOrWhiteSpace(ClientInfo.adresse))
+            {
+                errorMessage = "Tous les champs sont obligatoires";
+                return Page();
+            }
+
+            try
+            {
+                string connectionString =
+                    "Data Source=LAPTOP-6S34EJMP\\SQLEXPRESS;" +
+                    "Initial Catalog=GestionStockDB;" +
+                    "Integrated Security=True;" +
+                    "TrustServerCertificate=True;";
+
+                using (SqlConnection con = new SqlConnection(connectionString))
+                {
+                    con.Open();
+                    string sql = @"UPDATE Client 
+                                   SET nom=@nom, email=@email, telephone=@telephone, adresse=@adresse 
+                                   WHERE Id=@id";
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
+                    {
+                        cmd.Parameters.AddWithValue("@id", ClientInfo.id);
+                        cmd.Parameters.AddWithValue("@nom", ClientInfo.nom);
+                        cmd.Parameters.AddWithValue("@email", ClientInfo.email);
+                        cmd.Parameters.AddWithValue("@telephone", ClientInfo.telephone);
+                        cmd.Parameters.AddWithValue("@adresse", ClientInfo.adresse);
+
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+
+                // Redirect to clients list after successful update
+                return RedirectToPage("/Clients");
+            }
+            catch (Exception ex)
+            {
+                errorMessage = "Erreur lors de la modification du client: " + ex.Message;
+                return Page();
+            }
+        }
+    }
+}

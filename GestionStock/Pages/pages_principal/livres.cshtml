@@ -1,0 +1,236 @@
+﻿@page
+@using GestionBibliotheque.Pages.pages_principal
+@model LivresModel
+@{
+    ViewData["Title"] = "WisdomNest - Gérer Livres";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    :root {
+        --bg-deep: #080a0c;
+        --bg-sidebar: #0f1216;
+        --bg-card: #161b22;
+        --neon-green: #29cf42;
+        --text-dim: #8b949e;
+        --text-bright: #f0f6fc;
+        --border-subtle: #30363d;
+    }
+
+    body, html {
+        background: var(--bg-deep) !important;
+        background-image: radial-gradient(circle at 50% -20%, #1a2d1f 0%, #080a0c 60%) !important;
+        color: var(--text-bright);
+        min-height: 100vh;
+    }
+
+    /* NUKE GLOBAL FOOTER */
+    footer.footer {
+        display: none !important;
+    }
+
+    /* SIDEBAR (Exact same as Admin) */
+    .custom-sidebar {
+        height: 100vh;
+        width: 240px;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background: var(--bg-sidebar);
+        padding: 20px 12px;
+        border-right: 1px solid var(--border-subtle);
+        z-index: 1000;
+    }
+
+    .nav-item-link {
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+        margin-bottom: 5px;
+        color: var(--text-bright);
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+
+        .nav-item-link:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--neon-green);
+        }
+
+        .nav-item-link.active {
+            background: rgba(41, 207, 66, 0.1);
+            color: var(--neon-green);
+            font-weight: bold;
+        }
+
+    /* CONTENT AREA */
+    .content-area {
+        margin-left: 240px;
+        padding: 40px;
+    }
+
+    .main-title {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        position: relative;
+    }
+
+        .main-title::after {
+            content: "";
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--neon-green);
+        }
+
+    /* TABLE & FORM STYLES */
+    .form-control {
+        background: #161b22;
+        border: 1px solid var(--border-subtle);
+        color: white;
+    }
+
+        .form-control:focus {
+            background: #161b22;
+            border-color: var(--neon-green);
+            color: white;
+            box-shadow: none;
+        }
+
+    .table {
+        color: var(--text-bright);
+        border-color: var(--border-subtle);
+    }
+
+        .table thead th {
+            color: var(--text-dim);
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+    .btn-neon {
+        background: var(--neon-green);
+        color: black;
+        font-weight: bold;
+        border: none;
+    }
+
+        .btn-neon:hover {
+            background: #24b63a;
+            color: black;
+        }
+
+    .btn-outline-neon {
+        border: 1px solid var(--neon-green);
+        color: var(--neon-green);
+    }
+
+        .btn-outline-neon:hover {
+            background: var(--neon-green);
+            color: black;
+        }
+
+    .pdf-link {
+        color: var(--neon-green);
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        .pdf-link:hover {
+            text-decoration: underline;
+        }
+
+    /* CENTERED FOOTER */
+    .centered-footer {
+        padding: 40px 0;
+        text-align: center;
+        color: white;
+    }
+
+        .centered-footer a {
+            color: var(--neon-green);
+            text-decoration: none;
+        }
+</style>
+
+<div class="custom-sidebar">
+    <h3 class="px-3 mb-4" style="color: var(--neon-green); font-weight: 800;">Admin Panel</h3>
+    <nav class="nav flex-column">
+        <a class="nav-item-link" href="/pages_principal/Admin">🏠 Dashboard</a>
+        <a class="nav-item-link active" href="/pages_principal/livres">📚 Gérer Livres</a>
+        <a class="nav-item-link" href="/pages_principal/Users">👤 Gérer Utilisateurs</a>
+        <a class="nav-item-link" href="/pages_principal/Commandes">🛒 Gérer Commandes</a>
+
+        <div class="mt-4 pt-3 border-top border-secondary">
+            <a class="nav-item-link text-danger" href="/pages_principal/Admin?decon=true">🚪 Déconnexion</a>
+        </div>
+    </nav>
+</div>
+
+<div class="content-area">
+    <h2 class="main-title">Liste des <span style="color: var(--neon-green)">Livres</span></h2>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <form method="get" class="d-flex gap-2" style="max-width: 400px; width: 100%;">
+            <input type="text" name="SearchTerm" value="@Model.SearchTerm" placeholder="Titre, Auteur, Categorie..." class="form-control" />
+            <button type="submit" class="btn btn-outline-neon">🔍</button>
+        </form>
+
+        <a class="btn btn-neon" href="/crud_pages/create/livre">➕ Ajouter un Livre</a>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-dark table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Titre</th>
+                    <th>Auteur</th>
+                    <th>Categorie</th>
+                    <th>Date</th>
+                    <th>Prix</th>
+                    <th>PDF</th>
+                    <th class="text-end">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var l in Model.listLivres)
+                {
+                    <tr>
+                        <td class="text-dim">@l.id</td>
+                        <td class="fw-bold">@l.Titre</td>
+                        <td>@l.Auteur</td>
+                        <td><span class="badge" style="background: rgba(41, 207, 66, 0.1); color: var(--neon-green);">@l.Categorie</span></td>
+                        <td>@l.Date</td>
+                        <td style="color: var(--neon-green)">@(l.Prix > 0 ? l.Prix + " DH" : "Gratuit")</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(l.PdfPath))
+                            {
+                                <a href="/uploads/books/@l.PdfPath" target="_blank" class="pdf-link">📄 Ouvrir</a>
+                            }
+                            else
+                            {
+                                <span class="text-muted">Aucun</span>
+                            }
+                        </td>
+                        <td class="text-end">
+                            <a class="btn btn-outline-light btn-sm me-1" href="/crud_pages/Edit/livre?id=@l.id">✏</a>
+                            <a class="btn btn-outline-danger btn-sm" href="/crud_pages/Delete/livre?id=@l.id">🗑</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="centered-footer">
+        <hr style="border-color: var(--border-subtle); width: 80%; margin: 20px auto;" />
+        &copy; 2025 - WisdomNest - <a href="/Privacy">Privacy</a>
+    </div>
+</div>

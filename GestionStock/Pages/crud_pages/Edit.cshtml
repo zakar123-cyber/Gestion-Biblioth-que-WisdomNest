@@ -1,0 +1,247 @@
+﻿@page "{type?}"
+@model GestionBibliotheque.Pages.crud_pages.EditModel
+@{
+    ViewData["Title"] = "Modifier - WisdomNest";
+    var role = HttpContext.Session.GetString("role") ?? "";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    :root {
+        --bg-deep: #080a0c;
+        --bg-sidebar: #0f1216;
+        --bg-card: #161b22;
+        --neon-green: #29cf42;
+        --text-dim: #8b949e;
+        --text-bright: #f0f6fc;
+        --border-subtle: #30363d;
+    }
+
+    body, html {
+        background: var(--bg-deep) !important;
+        background-image: radial-gradient(circle at 50% -20%, #1a2d1f 0%, #080a0c 60%) !important;
+        color: var(--text-bright);
+        min-height: 100vh;
+    }
+
+    /* NUKE GLOBAL FOOTER */
+    footer.footer {
+        display: none !important;
+    }
+
+    /* SIDEBAR - Standard Admin Sidebar */
+    .custom-sidebar {
+        height: 100vh;
+        width: 240px;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background: var(--bg-sidebar);
+        padding: 20px 12px;
+        border-right: 1px solid var(--border-subtle);
+        z-index: 1000;
+    }
+
+    .nav-item-link {
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+        margin-bottom: 5px;
+        color: var(--text-bright);
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+
+        .nav-item-link:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--neon-green);
+        }
+
+        .nav-item-link.active {
+            background: rgba(41, 207, 66, 0.1);
+            color: var(--neon-green);
+            font-weight: bold;
+        }
+
+    /* CONTENT AREA */
+    .content-area {
+        margin-left: 240px;
+        padding: 40px;
+    }
+
+    /* FORM STYLING */
+    .edit-panel {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 30px;
+        max-width: 800px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .form-label {
+        color: var(--text-dim);
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .form-control {
+        background: #0d1117 !important;
+        border: 1px solid var(--border-subtle) !important;
+        color: white !important;
+    }
+
+        .form-control:focus {
+            border-color: var(--neon-green) !important;
+            box-shadow: 0 0 0 0.25rem rgba(41, 207, 66, 0.15) !important;
+        }
+
+    .btn-neon {
+        background: var(--neon-green);
+        color: black;
+        font-weight: bold;
+        border: none;
+    }
+
+        .btn-neon:hover {
+            background: #24b63a;
+            color: black;
+        }
+
+    /* FOOTER */
+    .centered-footer {
+        padding: 40px 0;
+        text-align: center;
+        color: white;
+    }
+
+        .centered-footer hr {
+            border: 0 !important;
+            height: 1px !important;
+            background-color: var(--border-subtle) !important;
+            opacity: 0.5 !important;
+            width: 80% !important;
+            margin: 20px auto !important;
+        }
+
+        .centered-footer a {
+            color: var(--neon-green);
+            text-decoration: none;
+        }
+</style>
+
+<div class="custom-sidebar">
+    <h3 class="px-3 mb-4" style="color: var(--neon-green); font-weight: 800;">Admin Panel</h3>
+    <nav class="nav flex-column">
+        <a class="nav-item-link" href="/pages_principal/Admin">🏠 Dashboard</a>
+        <a class="nav-item-link @(Model.Type == "livre" ? "active" : "")" href="/pages_principal/livres">📚 Gérer Livres</a>
+        <a class="nav-item-link @(Model.Type == "user" ? "active" : "")" href="/pages_principal/Users">👤 Gérer Utilisateurs</a>
+        <a class="nav-item-link @(Model.Type == "commande" ? "active" : "")" href="/pages_principal/Commandes">🛒 Gérer Commandes</a>
+        <div class="mt-4 pt-3 border-top border-secondary">
+            <a class="nav-item-link text-danger" href="/pages_principal/Admin?decon=true">🚪 Déconnexion</a>
+        </div>
+    </nav>
+</div>
+
+<div class="content-area">
+    <h2 class="mb-4" style="font-weight: 700;">
+        Modifier <span style="color: var(--neon-green)">
+            @(Model.Type == "livre" ? "un Livre" :
+                        Model.Type == "user" ? "un Utilisateur" :
+                        Model.Type == "commande" ? "une Commande" : "l'Élément")
+        </span>
+    </h2>
+
+    <div class="edit-panel">
+        <form method="post" enctype="multipart/form-data">
+            @if (Model.Type == "livre")
+            {
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Titre</label>
+                        <input type="text" name="Titre" class="form-control" required value="@Model.Item.Titre" />
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Auteur</label>
+                        <input type="text" name="Auteur" class="form-control" required value="@Model.Item.Auteur" />
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Catégorie</label>
+                        <input type="text" name="Categorie" class="form-control" required value="@Model.Item.Categorie" />
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Date</label>
+                        <input type="date" name="Date" class="form-control" required value="@Model.Item.Date" />
+                    </div>
+                    <div class="col-md-12">
+                        <label class="form-label">Prix (DH)</label>
+                        <input type="number" name="Prix" class="form-control" required value="@Model.Item.Prix" />
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Fichier PDF</label>
+                        <input type="file" name="PdfFile" class="form-control" accept=".pdf" />
+                        <small class="text-dim">Laisser vide pour conserver l'ancien</small>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">Photo de Couverture</label>
+                        <input type="file" name="PhotoFile" class="form-control" accept="image/*" />
+                        <small class="text-dim">Laisser vide pour garder l'actuelle</small>
+                    </div>
+
+                    @if (Model.Item.Photo != null)
+                    {
+                        <div class="col-12">
+                            <label class="form-label d-block">Couverture actuelle</label>
+                            <img src="/uploads/books/photos/@Model.Item.Photo" width="100" class="rounded border border-secondary" />
+                        </div>
+                    }
+                </div>
+            }
+            else if (Model.Type == "user")
+            {
+                <div class="mb-3">
+                    <label class="form-label">Nom complet</label>
+                    <input type="text" name="Nom" class="form-control" required value="@Model.Item.Nom" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" name="Email" class="form-control" required value="@Model.Item.Email" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Role</label>
+                    <select name="Role" class="form-control">
+                        <option value="user" selected="@(Model.Item.Role == "user")">User</option>
+                        <option value="admin" selected="@(Model.Item.Role == "admin")">Admin</option>
+                    </select>
+                </div>
+            }
+            else if (Model.Type == "commande")
+            {
+                <div class="mb-3">
+                    <label class="form-label">ID Utilisateur</label>
+                    <input type="number" name="UserId" class="form-control" required value="@Model.Item.UserId" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">ID Livre</label>
+                    <input type="number" name="LivreId" class="form-control" required value="@Model.Item.LivreId" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Statut</label>
+                    <input type="text" name="Statut" class="form-control" required value="@Model.Item.Statut" />
+                </div>
+            }
+
+            <div class="mt-4 pt-3 border-top border-secondary d-flex gap-2">
+                <button type="submit" class="btn btn-neon px-4">Enregistrer les modifications</button>
+                <a href="/pages_principal/@(Model.Type == "livre" ? "livres" : Model.Type == "user" ? "Users" : "Commandes")" class="btn btn-outline-light">Annuler</a>
+            </div>
+        </form>
+    </div>
+
+    <div class="centered-footer mt-5">
+        <hr />
+        &copy; 2025 - WisdomNest - <a href="/Privacy">Privacy</a>
+    </div>
+</div>

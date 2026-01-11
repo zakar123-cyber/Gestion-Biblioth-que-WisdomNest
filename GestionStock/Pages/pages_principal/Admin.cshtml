@@ -1,0 +1,236 @@
+﻿@page
+@model GestionBibliotheque.Pages.pages_principal.AdminModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+
+    var role = HttpContext.Session.GetString("role") ?? "";
+    var loginError = TempData["AdminError"] as string;
+
+    // If not logged in as admin, treat it like a landing page (centered, no sidebar offset)
+    if (role != "admin")
+    {
+        ViewData["NoSidebar"] = true;
+    }
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    :root {
+        --bg-deep: #080a0c;
+        --bg-sidebar: #0f1216;
+        --bg-card: #161b22;
+        --neon-green: #29cf42;
+        --text-dim: #8b949e;
+        --text-bright: #f0f6fc;
+        --border-subtle: #30363d;
+    }
+
+    /* GLOBAL THEME */
+    body, html {
+        background: var(--bg-deep) !important;
+        background-image: radial-gradient(circle at 50% -20%, #1a2d1f 0%, #080a0c 60%) !important;
+        color: var(--text-bright);
+        min-height: 100vh;
+    }
+
+    /* NUKE GLOBAL FOOTER - We will add local centered ones */
+    footer.footer {
+        display: none !important;
+    }
+
+    /* LOGIN PANEL STYLE */
+    .admin-login-panel {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 40px;
+        margin-top: 100px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .form-control {
+        background: #0d1117;
+        border: 1px solid var(--border-subtle);
+        color: white;
+    }
+
+        .form-control:focus {
+            background: #0d1117;
+            border-color: var(--neon-green);
+            color: white;
+            box-shadow: 0 0 0 0.25rem rgba(41, 207, 66, 0.25);
+        }
+
+        .form-control::placeholder {
+            color: var(--text-dim);
+        }
+
+    .btn-neon {
+        background: var(--neon-green);
+        color: black;
+        font-weight: bold;
+        border: none;
+    }
+
+        .btn-neon:hover {
+            background: #24b63a;
+            color: black;
+        }
+
+    /* SIDEBAR STYLE */
+    .custom-sidebar {
+        height: 100vh;
+        width: 240px;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background: var(--bg-sidebar);
+        padding: 20px 12px;
+        border-right: 1px solid var(--border-subtle);
+        z-index: 1000;
+    }
+
+    .nav-item-link {
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+        margin-bottom: 5px;
+        color: var(--text-bright);
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+
+        .nav-item-link:hover {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--neon-green);
+        }
+
+        .nav-item-link.active {
+            background: rgba(41, 207, 66, 0.1);
+            color: var(--neon-green);
+            font-weight: bold;
+        }
+
+    /* DASHBOARD CONTENT */
+    .content-area {
+        margin-left: 240px;
+        padding: 40px;
+    }
+
+    .stat-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 12px;
+        padding: 25px;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon-green);
+        }
+
+    .stat-value {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--neon-green);
+    }
+
+    /* FOOTER FIX */
+    .centered-footer {
+        padding: 40px 0;
+        text-align: center;
+        color: white;
+    }
+
+        .centered-footer a {
+            color: var(--neon-green);
+            text-decoration: none;
+        }
+</style>
+
+@if (role != "admin")
+{
+    <div class="container d-flex flex-column align-items-center">
+        <div class="admin-login-panel w-100" style="max-width: 450px;">
+            <h3 class="text-center mb-4" style="font-weight: 800;">🔐 <span style="color: var(--neon-green)">Admin</span> Login</h3>
+
+            @if (!string.IsNullOrEmpty(loginError))
+            {
+                <div class="alert bg-danger-subtle text-danger border-danger py-2 text-center">@loginError</div>
+            }
+
+            <form method="post">
+                <div class="mb-3">
+                    <label class="form-label text-dim">Username</label>
+                    <input type="text" name="username" class="form-control" required />
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label text-dim">Password</label>
+                    <input type="password" name="password" class="form-control" required />
+                </div>
+
+                <button class="btn btn-neon w-100 py-2">Se connecter</button>
+            </form>
+        </div>
+
+        <div class="centered-footer">
+            &copy; 2025 - WisdomNest - <a href="/Privacy">Privacy</a>
+        </div>
+    </div>
+    return;
+}
+
+<div class="custom-sidebar">
+    <h3 class="px-3 mb-4" style="color: var(--neon-green); font-weight: 800;">Admin Panel</h3>
+
+    <nav class="nav flex-column">
+        <a class="nav-item-link active" href="/pages_principal/Admin">🏠 Dashboard</a>
+        <a class="nav-item-link" href="/pages_principal/livres">📚 Gérer Livres</a>
+        <a class="nav-item-link" href="/pages_principal/Users">👤 Gérer Utilisateurs</a>
+        <a class="nav-item-link" href="/pages_principal/Commandes">🛒 Gérer Commandes</a>
+
+        <div class="mt-4 pt-3 border-top border-secondary">
+            <a class="nav-item-link text-danger" href="/pages_principal/Admin?decon=true">🚪 Déconnexion</a>
+        </div>
+    </nav>
+</div>
+
+<div class="content-area">
+    <h2 class="mb-5" style="font-weight: 700;">Dashboard <span style="color: var(--neon-green);">Administrateur</span></h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h5 class="text-dim">Total Livres</h5>
+                <p class="stat-value">@Model.TotalLivres</p>
+                <a href="/pages_principal/livres" class="btn btn-sm btn-outline-light mt-2">Gérer</a>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h5 class="text-dim">Total Utilisateurs</h5>
+                <p class="stat-value">@Model.TotalUsers</p>
+                <a href="/pages_principal/Users" class="btn btn-sm btn-outline-light mt-2">Gérer</a>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h5 class="text-dim">Commandes en attente</h5>
+                <p class="stat-value">@Model.CommandesEnAttente</p>
+                <a href="/pages_principal/Commandes" class="btn btn-sm btn-outline-light mt-2">Gérer</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="centered-footer mt-5">
+        <hr style="border-color: var(--border-subtle); width: 80%; margin: 20px auto;" />
+        &copy; 2025 - WisdomNest - <a href="/Privacy">Privacy</a>
+    </div>
+</div>

@@ -1,0 +1,39 @@
+﻿@page
+@using Microsoft.Data.SqlClient
+
+@{
+    try
+    {
+        // Get client id from query string
+        int id = Convert.ToInt32(Request.Query["id"]);
+
+        // Connection string
+        string connectionString =
+            "Data Source=LAPTOP-6S34EJMP\\SQLEXPRESS;" +
+            "Initial Catalog=GestionStockDB;" +
+            "Integrated Security=True;" +
+            "TrustServerCertificate=True;";
+
+        using (SqlConnection con = new SqlConnection(connectionString))
+        {
+
+            con.Open();
+
+            string sql = "DELETE FROM Client WHERE Id=@id";
+            using (SqlCommand cmd = new SqlCommand(sql, con))
+            {
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.ExecuteNonQuery();
+            }
+        }
+
+        // Redirect to clients list after deletion
+        Response.Redirect("/Clients");
+    }
+    catch (Exception ex)
+    {
+        <div class="alert alert-danger">
+            Erreur lors de la suppression du client: @ex.Message
+        </div>
+    }
+}

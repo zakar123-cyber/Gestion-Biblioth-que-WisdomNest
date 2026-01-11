@@ -1,0 +1,38 @@
+﻿@page
+@model GestionStock.Pages.ClientsModel
+@{
+    ViewData["Title"] = "Clients";
+}
+
+<h2>Liste des clients</h2>
+
+<a class="btn btn-primary mb-3" asp-page="/create">Nouveau client</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nom</th>
+            <th>Email</th>
+            <th>Téléphone</th>
+            <th>Adresse</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.listClients)
+        {
+            <tr>
+                <td>@item.id</td>
+                <td>@item.nom</td>
+                <td>@item.email</td>
+                <td>@item.telephone</td>
+                <td>@item.adresse</td>
+                <td>
+                    <a class="btn btn-primary btn-sm" asp-page="/edit" asp-route-id="@item.id">Editer</a>
+                    <a class="btn btn-danger btn-sm" asp-page="/delete" asp-route-id="@item.id">Supprimer</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

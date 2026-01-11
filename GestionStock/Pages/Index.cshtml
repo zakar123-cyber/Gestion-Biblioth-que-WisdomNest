@@ -1,0 +1,237 @@
+﻿@page
+@model GestionBibliotheque.Pages.IndexModel
+@{
+    ViewData["Title"] = "WisdomNest - Accueil";
+    ViewData["NoSidebar"] = true;
+
+    var loggedIn = !string.IsNullOrEmpty(HttpContext.Session.GetString("UserName"));
+    var role = HttpContext.Session.GetString("role") ?? "user";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    :root {
+        --bg-deep: #080a0c;
+        --bg-panel: #161b22;
+        --neon-green: #29cf42;
+        --text-dim: #8b949e;
+        --border-subtle: #30363d;
+    }
+
+    footer.footer {
+        display: none !important;
+    }
+
+    body, html {
+        background: var(--bg-deep) !important;
+        background-image: radial-gradient(circle at 50% -20%, #1a2d1f 0%, #080a0c 60%) !important;
+        color: white;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-section {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 100px;
+    }
+
+    .display-3 {
+        font-weight: 800;
+        letter-spacing: -1px;
+    }
+
+    .btn-neon {
+        background: var(--neon-green);
+        color: black;
+        font-weight: bold;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 8px;
+    }
+
+        .btn-neon:hover {
+            background: #24b63a;
+            transform: translateY(-2px);
+            color: black;
+        }
+
+    .btn-outline-neon {
+        border: 2px solid var(--neon-green);
+        color: var(--neon-green);
+        font-weight: bold;
+        padding: 10px 28px;
+        border-radius: 8px;
+    }
+
+        .btn-outline-neon:hover {
+            background: rgba(41, 207, 66, 0.1);
+            color: var(--neon-green);
+        }
+
+    .panel {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 400px;
+        background: var(--bg-panel);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 30px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        z-index: 1050;
+        animation: fadeIn 0.3s ease-out;
+    }
+
+    /* THE FIX: Clearer Input Styles */
+    .form-control {
+        background: #0d1117;
+        border: 1px solid var(--border-subtle);
+        color: white; /* Text you type is white */
+    }
+
+        /* Target the placeholder text (Nom complet, Email, etc.) */
+        .form-control::placeholder {
+            color: var(--neon-green) !important;
+            opacity: 0.8;
+        }
+
+        .form-control:focus {
+            background: #0d1117;
+            border-color: var(--neon-green);
+            color: white;
+            box-shadow: 0 0 0 0.25rem rgba(41, 207, 66, 0.25);
+        }
+
+    .btn-annuler {
+        color: white !important;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.2s;
+        background: transparent;
+        border: none;
+        padding: 10px;
+        margin-top: 5px;
+    }
+
+        .btn-annuler:hover {
+            color: var(--neon-green) !important;
+        }
+
+    .overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.8);
+        backdrop-filter: blur(4px);
+        z-index: 1040;
+    }
+
+    .landing-footer {
+        padding: 40px 0;
+        text-align: center;
+        color: white;
+        font-size: 14px;
+    }
+
+        .landing-footer a {
+            color: var(--neon-green);
+            text-decoration: none;
+        }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translate(-50%, -45%);
+        }
+
+        to {
+            opacity: 1;
+            transform: translate(-50%, -50%);
+        }
+    }
+</style>
+
+<div id="overlay" class="overlay" onclick="closePanels()"></div>
+
+<div class="hero-section">
+    <h1 class="display-3 mb-3">Bienvenue à <span style="color: var(--neon-green)">WisdomNest</span></h1>
+    <p class="lead text-dim mb-5">Accédez à des milliers de livres numériques gratuitement ou à petit prix.</p>
+
+    <div class="d-flex gap-3">
+        @if (!loggedIn)
+        {
+            <button class="btn btn-neon" onclick="openPanel('panel-login')">Se connecter</button>
+            <button class="btn btn-outline-neon" onclick="openPanel('panel-register')">Créer un compte</button>
+        }
+        else
+        {
+            <a href="/pages_principal/Users" class="btn btn-neon">📚 Accéder à ma bibliothèque</a>
+        }
+    </div>
+</div>
+
+<div id="panel-login" class="panel">
+    <h3 class="mb-4">Se connecter</h3>
+    @if (TempData["ErrorLogin"] != null)
+    {
+        <div class="alert bg-danger-subtle text-danger border-danger py-2">@TempData["ErrorLogin"]</div>
+    }
+    <form method="post" asp-page-handler="Login">
+        <input type="email" name="Email" class="form-control mb-3 py-2" placeholder="Email" required />
+        <input type="password" name="Password" class="form-control mb-4 py-2" placeholder="Mot de passe" required />
+        <div class="d-grid gap-2 text-center">
+            <button type="submit" class="btn btn-neon">Connexion</button>
+            <button type="button" class="btn-annuler" onclick="closePanels()">Annuler</button>
+        </div>
+    </form>
+</div>
+
+<div id="panel-register" class="panel">
+    <h3 class="mb-4">Créer un compte</h3>
+    <form method="post" asp-page-handler="Register">
+        <input type="text" name="Nom" class="form-control mb-3" placeholder="Nom complet" required />
+        <input type="email" name="Email" class="form-control mb-3" placeholder="Email" required />
+        <input type="password" name="Password" class="form-control mb-4" placeholder="Mot de passe" required />
+        <div class="d-grid gap-2 text-center">
+            <button class="btn btn-neon">Créer le compte</button>
+            <button type="button" class="btn-annuler" onclick="closePanels()">Annuler</button>
+        </div>
+    </form>
+</div>
+
+<div class="landing-footer">
+    &copy; 2025 - WisdomNest - <a href="/Privacy">Privacy</a>
+</div>
+
+<script>
+    function openPanel(id) {
+        document.getElementById('overlay').style.display = 'block';
+        document.querySelectorAll('.panel').forEach(p => p.style.display='none');
+        document.getElementById(id).style.display = 'block';
+    }
+    function closePanels() {
+        document.getElementById('overlay').style.display = 'none';
+        document.querySelectorAll('.panel').forEach(p => p.style.display='none');
+    }
+
+    @if (TempData["ErrorLogin"] != null)
+    {
+        <text>openPanel('panel-login');</text>
+    }
+    @if (TempData["ErrorRegister"] != null || TempData["SuccessRegister"] != null)
+    {
+        <text>openPanel('panel-register');</text>
+    }
+</script>
